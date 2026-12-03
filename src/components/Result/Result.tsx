@@ -1,8 +1,6 @@
-import { useNavigate } from "react-router-dom";
 import { getLastResult } from "../../utils/storage";
 
 const Result = () => {
-  const navigate = useNavigate();
   const lastResult = getLastResult();
   return (
     <div className="d-md-flex gap-2 col-12 justify-content-center">
